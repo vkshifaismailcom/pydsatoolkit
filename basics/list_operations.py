@@ -15,13 +15,19 @@
 # numbers = [5, 12, 18, 25, 40, 55]
 # result=linear_search(numbers,40)
 # print(result)
-def linear_search(numbers, target):
-    for i in range(len(numbers)):
-        if numbers[i] == target:
-            return i
+# def linear_search(numbers, target):
+#     for i in range(len(numbers)):
+#         if numbers[i] == target:
+#             return i
 
-    return -1
-
-
-
-
+#     return -1
+def reverse(num):
+    left=0
+    right=len(num)-1
+    for i in range(len(num)//2):
+        num[left],num[right]=num[right],num[left]
+        left+=1
+        right-=1
+    print(num) 
+num=[50, 40, 30, 20, 10]
+reverse(num)
