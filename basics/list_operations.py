@@ -327,43 +327,66 @@
 #     print(current.data,end=" -> ")
 #     current=current.next
 # print(None)
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# numbers = [10, 20, 30, 40]
+# head=None
+# current=None
+# for num in numbers:
+#     new=Node(num)
+#     if head is None:
+#         head=new
+#         current=new
+#     else:
+#         current.next=new
+#         current=new
+# news=Node(5)
+# news.next=head
+# head=news
+# current=head
+# newnode=Node("sivk")
+# while current.next is not None:
+#     current=current.next
+# current.next=newnode
+# current=head
+# newso=Node("shifa")
+# while current.data !=20:
+#     current=current.next
+# newso.next=current.next
+# current.next=newso
+# current= head
+# head=head.next
+# current=head
+# while current.next.next is not None:
+#     current=current.next
+# current.next=None
+# current=head
+# while current is not None:
+#     print(current.data,end=" -> ")
+#     current=current.next
+# print(None)
 class Node:
     def __init__(self,data):
         self.data=data
         self.next=None
-numbers = [10, 20, 30, 40]
-head=None
-current=None
-for num in numbers:
-    new=Node(num)
-    if head is None:
-        head=new
-        current=new
-    else:
-        current.next=new
-        current=new
-news=Node(5)
-news.next=head
-head=news
+        self.prev=None
+a=Node(5)
+b=Node(10)
+c=Node(15)
+a.next=b
+b.next=c
+b.prev=a
+c.prev=b
+head=a
 current=head
-newnode=Node("sivk")
-while current.next is not None:
-    current=current.next
-current.next=newnode
-current=head
-newso=Node("shifa")
-while current.data !=20:
-    current=current.next
-newso.next=current.next
-current.next=newso
-current= head
-head=head.next
-current=head
-while current.next.next is not None:
-    current=current.next
-current.next=None
-current=head
+print("forward")
 while current is not None:
-    print(current.data,end=" -> ")
+    print(current.data)
     current=current.next
-print(None)
+current=c
+print("backward")
+while current is not None:
+    print(current.data)
+    current=current.prev
