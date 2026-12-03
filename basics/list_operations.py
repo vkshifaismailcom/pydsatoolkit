@@ -46,24 +46,40 @@
 # while current is not None:
 #     print(current.data)
 #     current = current.next
+#   
 class Node:
-    def __init__(self,data):
-        self.data=data
-        self.next=None
-first=Node(5)
-second=Node(15)
-third=Node(25)
-four=Node(35)
-five=Node(45)
-first.next=second
-second.next=third
-third.next=four
-four.next=five
-head=first
-current=head
-num=0
+    def __init__(self, data):
+        self.data = data
+        self.next = None
+
+
+# Existing Python list
+numbers = [5, 15, 25, 35, 45, 55]
+
+# Initially, the linked list is empty
+head = None
+current = None
+
+
+# Convert Python list into a singly linked list
+for value in numbers:
+
+    new_node = Node(value)
+
+    if head is None:
+        head = new_node
+        current = new_node
+
+    else:
+        current.next = new_node
+        current = new_node
+
+
+# Display the linked list
+current = head
+
 while current is not None:
-    print(current.data)
-    num+=1
-    current=current.next
-print(f"total numbers of nodes:{num}")   
+    print(current.data, end=" -> ")
+    current = current.next
+
+print("None")
