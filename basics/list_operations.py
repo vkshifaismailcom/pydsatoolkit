@@ -47,39 +47,60 @@
 #     print(current.data)
 #     current = current.next
 #   
+# class Node:
+#     def __init__(self, data):
+#         self.data = data
+#         self.next = None
+
+
+# # Existing Python list
+# numbers = [5, 15, 25, 35, 45, 55]
+
+# # Initially, the linked list is empty
+# head = None
+# current = None
+
+
+# # Convert Python list into a singly linked list
+# for value in numbers:
+
+#     new_node = Node(value)
+
+#     if head is None:
+#         head = new_node
+#         current = new_node
+
+#     else:
+#         current.next = new_node
+#         current = new_node
+
+
+# # Display the linked list
+# current = head
+
+# while current is not None:
+#     print(current.data, end=" -> ")
+#     current = current.next
+
+# print("None")
 class Node:
-    def __init__(self, data):
-        self.data = data
-        self.next = None
-
-
-# Existing Python list
-numbers = [5, 15, 25, 35, 45, 55]
-
-# Initially, the linked list is empty
-head = None
-current = None
-
-
-# Convert Python list into a singly linked list
-for value in numbers:
-
-    new_node = Node(value)
-
+    def __init__(self,data):
+        self.data=data
+        self.next=None
+numbers=[12, 24, 36, 48, 60]
+head=None
+current=None
+for num in numbers:
+    newnode=Node(num)
     if head is None:
-        head = new_node
-        current = new_node
-
+        head=newnode
+        current=newnode
     else:
-        current.next = new_node
-        current = new_node
-
-
-# Display the linked list
-current = head
-
+        current.next=newnode
+        current=newnode
+current=head
 while current is not None:
-    print(current.data, end=" -> ")
-    current = current.next
-
-print("None")
+    
+    print(current.data, end=" ")
+    current=current.next
+print(None)
