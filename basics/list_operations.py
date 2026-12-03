@@ -32,17 +32,38 @@
 # num=[50, 40, 30, 20, 10]
 # reverse(num)
 
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# first=Node(10)
+# second=Node(20)
+# third=Node(30)
+# first.next=second
+# second.next=third
+# head=first
+# current=head
+# while current is not None:
+#     print(current.data)
+#     current = current.next
 class Node:
     def __init__(self,data):
         self.data=data
         self.next=None
-first=Node(10)
-second=Node(20)
-third=Node(30)
+first=Node(5)
+second=Node(15)
+third=Node(25)
+four=Node(35)
+five=Node(45)
 first.next=second
 second.next=third
+third.next=four
+four.next=five
 head=first
 current=head
+num=0
 while current is not None:
     print(current.data)
-    current = current.next
+    num+=1
+    current=current.next
+print(f"total numbers of nodes:{num}")   
