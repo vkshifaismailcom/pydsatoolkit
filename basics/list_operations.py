@@ -271,16 +271,35 @@
 # while current is not None:
 #     print(current.data)
 #     current=current.next
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# a=Node(1)
+# b=Node(2)
+# c=Node(3)
+# a.next=b
+# b.next=c
+# head=a
+# current=head
+# while current is not None:
+#     print(current.data)
+#     current=current.next
 class Node:
     def __init__(self,data):
         self.data=data
         self.next=None
-a=Node(1)
-b=Node(2)
-c=Node(3)
-a.next=b
-b.next=c
-head=a
+number=[7, 14, 21, 28, 35, 42]
+head=None
+current=None
+for num in number:
+    new=Node(num)
+    if head is None:
+        head =new
+        current= new
+    else:
+        current.next=new
+        current=new
 current=head
 while current is not None:
     print(current.data)
