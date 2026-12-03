@@ -168,25 +168,68 @@
 # while current is not None:
 #     print(current.data)
 #     current=current.next
-class Node:
-    def __init__(self,data):
-        self.data=data
-        self.next=None
-first=Node(10)
-second=Node(20)
-third=Node(30)
-four=Node(40)
-first.next=second
-second.next=third
-third.next=four
-head=first
-newnode=Node("sivk")    
-current=head
-while current.next is not None:
-    current=current.next
-current.next=newnode
-current=head
-while current is not None:
-    print(current.data)
-    current=current.next
-    
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# first=Node(10)
+# second=Node(20)
+# third=Node(30)
+# four=Node(40)
+# first.next=second
+# second.next=third
+# third.next=four
+# head=first
+# newnode=Node("sivk")    
+# current=head
+# while current.next is not None:
+#     current=current.next
+# current.next=newnode
+# current=head
+# while current is not None:
+#     print(current.data)
+#     current=current.next
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# first=Node(10)
+# second=Node(20)
+# third=Node(30)
+# four=Node(40)
+# first.next=second
+# second.next=third
+# third.next=four
+# head=first
+# newnode=Node("sivk")    
+# current=head
+# while current.data !=20:
+#     current=current.next
+# newnode.next=current.next
+# current.next=newnode
+# current=head
+# while current is not None:
+#     print(current.data)
+#     current=current.next
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# a=Node(1)
+# b=Node(2)
+# c=Node(3)
+# d=Node(4)
+# a.next=b
+# b.next=c
+# c.next=d
+# head=a
+# new=Node("sivk")
+# current=head
+# while current.data != 2:
+#     current=current.next
+# new.next=current.next
+# current.next=new
+# current=head
+# while current is not None:
+#     print(current.data)
+#     current=current.next
