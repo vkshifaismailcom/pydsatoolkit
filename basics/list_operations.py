@@ -83,11 +83,33 @@
 #     current = current.next
 
 # print("None")
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# numbers=[12, 24, 36, 48, 60]
+# head=None
+# current=None
+# for num in numbers:
+#     newnode=Node(num)
+#     if head is None:
+#         head=newnode
+#         current=newnode
+#     else:
+#         current.next=newnode
+#         current=newnode
+# current=head
+# while current is not None:
+    
+#     print(current.data, end=" ")
+#     current=current.next
+# print(None)
+
 class Node:
     def __init__(self,data):
         self.data=data
         self.next=None
-numbers=[12, 24, 36, 48, 60]
+numbers = [8, 16, 24, 32, 40, 48, 56]
 head=None
 current=None
 for num in numbers:
@@ -99,8 +121,10 @@ for num in numbers:
         current.next=newnode
         current=newnode
 current=head
+count=0
 while current is not None:
-    
-    print(current.data, end=" ")
+    print(current.data, end=" -> ")
+    count+=1
     current=current.next
 print(None)
+print(f"the count is : {count}")
