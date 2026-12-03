@@ -21,13 +21,28 @@
 #             return i
 
 #     return -1
-def reverse(num):
-    left=0
-    right=len(num)-1
-    for i in range(len(num)//2):
-        num[left],num[right]=num[right],num[left]
-        left+=1
-        right-=1
-    print(num) 
-num=[50, 40, 30, 20, 10]
-reverse(num)
+# def reverse(num):
+#     left=0
+#     right=len(num)-1
+#     for i in range(len(num)//2):
+#         num[left],num[right]=num[right],num[left]
+#         left+=1
+#         right-=1
+#     print(num) 
+# num=[50, 40, 30, 20, 10]
+# reverse(num)
+
+class Node:
+    def __init__(self,data):
+        self.data=data
+        self.next=None
+first=Node(10)
+second=Node(20)
+third=Node(30)
+first.next=second
+second.next=third
+head=first
+current=head
+while current is not None:
+    print(current.data)
+    current = current.next
