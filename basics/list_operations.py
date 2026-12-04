@@ -434,8 +434,13 @@ head =a
 new=Node("sivk")
 new.next=head
 head=new
-
 current=head
+news=Node("peepi")
+while current.next is not None:
+    current=current.next
+current.next=news
+current=head
+
 while current is not None:
     print(current.data)
     current=current.next
