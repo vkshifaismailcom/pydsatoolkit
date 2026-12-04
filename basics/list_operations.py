@@ -440,7 +440,12 @@ while current.next is not None:
     current=current.next
 current.next=news
 current=head
-
+newss=Node("shifa ismail vk")
+while current.data !=2:
+    current=current.next
+newss.next=current.next
+current.next=newss
+current=head
 while current is not None:
     print(current.data)
     current=current.next
