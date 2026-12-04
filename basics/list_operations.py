@@ -417,22 +417,57 @@
 # while current is not None:
 #     print(current.data)
 #     current=current.next
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# a=Node(1)
+# b=Node(2)
+# c=Node(3)
+# d=Node(4)
+# e=Node(5)
+# a.next=b
+# b.next=c
+# c.next=d
+# d.next=e
+# head =a 
+# new=Node("sivk")
+# new.next=head
+# head=new
+# current=head
+# news=Node("peepi")
+# while current.next is not None:
+#     current=current.next
+# current.next=news
+# current=head
+# newss=Node("shifa ismail vk")
+# while current.data !=2:
+#     current=current.next
+# newss.next=current.next
+# current.next=newss
+# current=head
+# while current is not None:
+#     print(current.data)
+#     current=current.next
 class Node:
     def __init__(self,data):
         self.data=data
         self.next=None
-a=Node(1)
+        self.prev=None
+a =Node(1)
 b=Node(2)
 c=Node(3)
 d=Node(4)
-e=Node(5)
 a.next=b
 b.next=c
+b.prev=a
 c.next=d
-d.next=e
-head =a 
+c.prev=b
+d.prev=c
+head=a
 new=Node("sivk")
 new.next=head
+head.prev=new
 head=new
 current=head
 news=Node("peepi")
@@ -440,12 +475,12 @@ while current.next is not None:
     current=current.next
 current.next=news
 current=head
-newss=Node("shifa ismail vk")
-while current.data !=2:
-    current=current.next
-newss.next=current.next
-current.next=newss
-current=head
+print("forward")
 while current is not None:
     print(current.data)
     current=current.next
+current=d
+print("backward")
+while current is not None:
+    print(current.data)
+    current=current.prev
