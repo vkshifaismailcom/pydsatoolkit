@@ -619,12 +619,30 @@
 # queue.pop(0)
 # print(queue)
 # print(queue[0])
-size=5
-queue=[None]*5
-rear=-1
-for data in [10,20,30,40,50]:
-    rear=(rear+1)%size
-    queue[rear]=data
+# size=5
+# queue=[None]*5
+# rear=-1
+# for data in [10,20,30,40,50]:
+#     rear=(rear+1)%size
+#     queue[rear]=data
+# print(queue)
+# rear=(rear+1)%size
+# print("new rear :",rear)
+# size =5
+# queue=[None]*5
+# rear=-1
+# for data in [1,2,4,8,16]:
+#     rear=(rear+1)%size
+#     queue[rear]=data
+# print(queue)
+# rear=(rear+1)%size
+# print("new rear : ",rear)
+from collections import deque
+queue=deque()
+queue.append(10)
+queue.append(20)
+queue.append(30)
+queue.append(40)
+queue.popleft()
 print(queue)
-rear=(rear+1)%size
-print("new rear :",rear)
+print(queue[0])
