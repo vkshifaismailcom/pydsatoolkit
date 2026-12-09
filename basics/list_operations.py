@@ -524,17 +524,16 @@ class Node:
     def __init__(self,data):
         self.data=data
         self.next=None
-a=Node(1)
-b=Node(2)
-c=Node(3)
-d=Node(4)
-e=Node(5)
-f=Node(6)
+        self.prev=None
+a=Node(11)
+b=Node(22)
+c=Node(33)
+
 a.next=b
+b.prev=a
 b.next=c
-c.next=d
-d.next=e
-e.next=f
+c.prev=b
+
 head=a
 num=[]
 current=head
