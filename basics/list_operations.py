@@ -541,12 +541,72 @@
 #     num.append(current.data)
 #     current=current.next
 # print(num)
-stack=[]
-stack.append(10)
-stack.append(20)
-stack.append(30)
-stack.append(40)
-print(stack)
-stack.pop()
-print(stack)
-print(stack[-1])
+# stack=[]
+# stack.append(10)
+# stack.append(20)
+# stack.append(30)
+# stack.append(40)
+# print(stack)
+# stack.pop()
+# print(stack)
+# print(stack[-1])
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# a=Node(10)
+# b=Node(20)
+# c=Node(30)
+# top=None
+# a.next=b
+# b.next=c
+
+
+# while current is not None:
+#     print(current.data)
+#     current=current.next
+# class Node:
+#     def __init__(self, data):
+#         self.data = data
+#         self.next = None
+
+
+# top = None
+
+# def push(data):
+#     global top
+
+#     newnode = Node(data)
+#     newnode.next = top
+#     top = newnode
+
+
+# push(10)
+# push(20)
+# push(30)
+
+# current = top
+
+# while current is not None:
+#     print(current.data)
+#     current = current.next
+class Node:
+    def __init__(self,data):
+        self.data=data
+        self.next=None
+top=None
+def push(data):
+    global top
+    newnode=Node(data)
+    newnode.next=top
+    top=newnode
+push(10)
+push(20)
+push(30)
+
+current = top
+
+while current is not None:
+    print(current.data)
+    current = current.next
+
