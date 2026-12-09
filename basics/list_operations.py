@@ -590,23 +590,32 @@
 # while current is not None:
 #     print(current.data)
 #     current = current.next
-class Node:
-    def __init__(self,data):
-        self.data=data
-        self.next=None
-top=None
-def push(data):
-    global top
-    newnode=Node(data)
-    newnode.next=top
-    top=newnode
-push(10)
-push(20)
-push(30)
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# top=None
+# def push(data):
+#     global top
+#     newnode=Node(data)
+#     newnode.next=top
+#     top=newnode
+# push(10)
+# push(20)
+# push(30)
 
-current = top
+# current = top
 
-while current is not None:
-    print(current.data)
-    current = current.next
+# while current is not None:
+#     print(current.data)
+#     current = current.next
 
+queue=[]
+queue.append(10)
+queue.append(20)
+queue.append(30)
+queue.append(40)
+print(queue)
+queue.pop()
+print(queue)
+print(queue[0])
