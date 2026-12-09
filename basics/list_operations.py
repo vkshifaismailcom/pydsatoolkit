@@ -449,42 +449,96 @@
 # while current is not None:
 #     print(current.data)
 #     current=current.next
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+#         self.prev=None
+# a =Node(1)
+# b=Node(2)
+# c=Node(3)
+# d=Node(4)
+# a.next=b
+# b.next=c
+# b.prev=a
+# c.next=d
+# c.prev=b
+# d.prev=c
+# head=a
+# new=Node("sivk")
+# new.next=head
+# head.prev=new
+# head=new
+# current=head
+# head=head.next
+# head.prev=None
+# current=head
+# news=Node("shifa")
+# current=head
+# while current.next is not None:
+#     current=current.next
+# current.next=news
+# news.prev=current
+# print("forward")
+# current=head   
+# while current is not None:
+#     print(current.data)
+#     current=current.next
+# print("backward")
+# current=head
+# while current.next is not None:
+#     current= current.next
+# while current is not None:
+#     print(current.data)
+#     current=current.prev
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+#         self.prev=None
+# number=[1,2,3,4,5,6,7]
+# head=None
+# current=None
+# for num in number:
+#     newnode=Node(num)
+#     if head is None:
+#         head=newnode
+#         current=newnode
+#     else:
+#         current.next=newnode
+#         newnode.prev=current
+#         current=newnode
+# print("forward")
+# current=head
+# while current is not None:
+#     print(current.data)
+#     current=current.next
+# print ("back")
+# current=head
+# while current.next is not None:
+#     current=current.next
+# while current is not None:
+#     print(current.data)
+#     current=current.prev
 class Node:
     def __init__(self,data):
         self.data=data
         self.next=None
-        self.prev=None
-a =Node(1)
+a=Node(1)
 b=Node(2)
 c=Node(3)
 d=Node(4)
+e=Node(5)
+f=Node(6)
 a.next=b
 b.next=c
-b.prev=a
 c.next=d
-c.prev=b
-d.prev=c
+d.next=e
+e.next=f
 head=a
-new=Node("sivk")
-new.next=head
-head.prev=new
-head=new
+num=[]
 current=head
-news=Node("shifa")
-current=head
-while current.next is not None:
-    current=current.next
-current.next=news
-news.prev=current
-print("forward")
-current=head   
 while current is not None:
-    print(current.data)
+    num.append(current.data)
     current=current.next
-print("backward")
-current=head
-while current.next is not None:
-    current= current.next
-while current is not None:
-    print(current.data)
-    current=current.prev
+print(num)
