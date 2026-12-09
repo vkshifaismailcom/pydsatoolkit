@@ -470,17 +470,21 @@ new.next=head
 head.prev=new
 head=new
 current=head
-news=Node("peepi")
+news=Node("shifa")
+current=head
 while current.next is not None:
     current=current.next
 current.next=news
-current=head
+news.prev=current
 print("forward")
+current=head   
 while current is not None:
     print(current.data)
     current=current.next
-current=d
 print("backward")
+current=head
+while current.next is not None:
+    current= current.next
 while current is not None:
     print(current.data)
     current=current.prev
