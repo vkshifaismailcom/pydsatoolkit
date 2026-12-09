@@ -673,15 +673,23 @@
 # print(queue)
 # print(queue.maxlen)
 # print(len(queue))
-from collections import deque
-queue=deque(maxlen=4)
-queue.append(10)
-queue.append(20)
-queue.append(30)
-queue.append(40)
-queue.append(50)
-print(queue)
-print(len(queue))
-print(queue.maxlen)
-print(queue[1])
-print(queue[-1])
+# from collections import deque
+# queue=deque(maxlen=4)
+# queue.append(10)
+# queue.append(20)
+# queue.append(30)
+# queue.append(40)
+# queue.append(50)
+# print(queue)
+# print(len(queue))
+# print(queue.maxlen)
+# print(queue[1])
+# print(queue[-1])
+numbers = [5, 10, 15, 20, 25, 30]
+target=20
+for i in range(len(numbers)):
+    if numbers[i]==target:
+        print(f"the index number is {i}")
+        break
+else:
+    print(f"index number is not found")
