@@ -520,24 +520,33 @@
 # while current is not None:
 #     print(current.data)
 #     current=current.prev
-class Node:
-    def __init__(self,data):
-        self.data=data
-        self.next=None
-        self.prev=None
-a=Node(11)
-b=Node(22)
-c=Node(33)
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+#         self.prev=None
+# a=Node(11)
+# b=Node(22)
+# c=Node(33)
 
-a.next=b
-b.prev=a
-b.next=c
-c.prev=b
+# a.next=b
+# b.prev=a
+# b.next=c
+# c.prev=b
 
-head=a
-num=[]
-current=head
-while current is not None:
-    num.append(current.data)
-    current=current.next
-print(num)
+# head=a
+# num=[]
+# current=head
+# while current is not None:
+#     num.append(current.data)
+#     current=current.next
+# print(num)
+stack=[]
+stack.append(10)
+stack.append(20)
+stack.append(30)
+stack.append(40)
+print(stack)
+stack.pop()
+print(stack)
+print(stack[-1])
