@@ -685,11 +685,27 @@
 # print(queue.maxlen)
 # print(queue[1])
 # print(queue[-1])
-numbers = [5, 10, 15, 20, 25, 30]
-target=20
-for i in range(len(numbers)):
-    if numbers[i]==target:
-        print(f"the index number is {i}")
+# numbers = [5, 10, 15, 20, 25, 30]
+# target=20
+# for i in range(len(numbers)):
+#     if numbers[i]==target:
+#         print(f"the index number is {i}")
+#         break
+# else:
+#     print(f"index number is not found")
+arr = [3, 8, 12, 17, 21, 26, 31, 38, 45]
+target = 31
+low=0
+high=len(arr)-1
+while low <= high:
+    mid=(low+high)//2
+    if arr[mid]==target:
+        print("Element found at index:", mid)
         break
+    elif arr[mid]<target:
+        low=mid+1
+    else:
+        high=mid-1
+
 else:
-    print(f"index number is not found")
+    print("Element not found")
