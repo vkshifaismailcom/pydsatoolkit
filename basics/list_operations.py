@@ -796,16 +796,23 @@
 #         j-=1
 #     arr[j+1]=current
 # print(arr)
-arr = [20, 5, 17, 2, 14, 8, 1]
-n=len(arr)
-count=0
-for i in range(1,n):
-    current=arr[i]
-    j=i-1
-    while j>=0 and arr[j]>current:
-        arr[j+1]=arr[j]
-        j-=1
-    arr[j+1]=current
-    count+=1
-print(f"sorted array: {arr} ")
-print(f"total shift:{count} ")
+# arr = [20, 5, 17, 2, 14, 8, 1]
+# n=len(arr)
+# count=0
+# for i in range(1,n):
+#     current=arr[i]
+#     j=i-1
+#     while j>=0 and arr[j]>current:
+#         arr[j+1]=arr[j]
+#         j-=1
+#         count+=1
+#     arr[j+1]=current
+    
+# print(f"sorted array: {arr} ")
+# print(f"total shift:{count} ")
+arr = [14, 3, 9, 1, 20, 7]
+new=sorted(arr)
+print(arr)
+arr.sort(reverse=True)
+print(arr)
+print(new)
