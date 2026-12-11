@@ -786,8 +786,19 @@
 #     arr[j + 1] = current
 
 # print(arr)
-arr = [15, 7, 12, 3, 9, 1]
+# arr = [15, 7, 12, 3, 9, 1]
+# n=len(arr)
+# for i in range(1,n):
+#     current=arr[i]
+#     j=i-1
+#     while j>=0 and arr[j]>current:
+#         arr[j+1]=arr[j]
+#         j-=1
+#     arr[j+1]=current
+# print(arr)
+arr = [20, 5, 17, 2, 14, 8, 1]
 n=len(arr)
+count=0
 for i in range(1,n):
     current=arr[i]
     j=i-1
@@ -795,4 +806,6 @@ for i in range(1,n):
         arr[j+1]=arr[j]
         j-=1
     arr[j+1]=current
-print(arr)
+    count+=1
+print(f"sorted array: {arr} ")
+print(f"total shift:{count} ")
