@@ -810,15 +810,49 @@
     
 # print(f"sorted array: {arr} ")
 # print(f"total shift:{count} ")
-arr = [14, 3, 9, 1, 20, 7]
+#arr = [14, 3, 9, 1, 20, 7]
 # new=sorted(arr)
 # print(arr)
 # arr.sort(reverse=True)
 # print(arr)
 # print(new)
-new=[]
-while arr:
-    small=max(arr)
-    new.append(small)
-    arr.remove(small)
-print(new)
+# new=[]
+# while arr:
+#     small=max(arr)
+#     new.append(small)
+#     arr.remove(small)
+# print(new)
+# a = "apple"
+# b = "banana"
+
+# print(hash(a))
+# print(hash(b))
+
+def hash_function(key):
+    return key % 5
+
+
+# Create an empty hash table
+hash_table = [None] * 5
+
+
+# Insert elements
+keys = [10, 12, 15, 18]
+
+for key in keys:
+    index = hash_function(key)
+    hash_table[index] = key
+
+
+# Display hash table
+print("Hash Table:", hash_table)
+
+
+# Search for an element
+target = 12
+index = hash_function(target)
+
+if hash_table[index] == target:
+    print("Element found at index:", index)
+else:
+    print("Element not found")
