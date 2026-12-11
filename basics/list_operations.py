@@ -709,19 +709,56 @@
 
 # else:
 #     print("Element not found")
-arr = [2, 4, 4, 4, 6, 8, 10, 12]
-target = 4
-low=0
-high=len(arr)-1
-while low<=high:
-    mid=(low+high)//2
-    if arr[mid]==target:
-        print("Element found at index:", mid)
-        break
-    elif arr[mid]<target:
-        low=mid+1
-    else:
-        high=mid-1
+# arr = [2, 4, 4, 4, 6, 8, 10, 12]
+# target = 4
+# low=0
+# high=len(arr)-1
+# while low<=high:
+#     mid=(low+high)//2
+#     if arr[mid]==target:
+#         print("Element found at index:", mid)
+#         break
+#     elif arr[mid]<target:
+#         low=mid+1
+    # else:
+    #     high=mid-1
 
-else:
-    print("Element not found")
+# else:
+#     print("Element not found")
+#bubble sort 
+# arr = [5, 3, 8, 2, 1]
+# n=len(arr)
+# for i in range(n):
+#     for j in range(n-i-1):
+#         if arr[j]>arr[j+1]:
+#             arr[j],arr[j+1]=arr[j+1],arr[j]
+# print(arr)
+# arr = [2, 4, 4, 4, 6, 8, 10, 12]
+# target = 4
+# high=len(arr)-1
+# low=0
+# while high>=low:
+#     mid=(low+high)//2
+#     if target==arr[mid]:
+#         print(f"found at {mid}")
+#         break
+#     elif target<arr[mid]:
+#         high=mid-1
+#     else:
+#         high=mid-1
+    
+arr = [5, 3, 8, 2, 1]
+
+n = len(arr)
+
+for i in range(n):
+    min_index = i
+
+    for j in range(i + 1, n):
+        if arr[j] < arr[min_index]:
+            min_index = j
+
+    arr[i], arr[min_index] = arr[min_index], arr[i]
+
+print(arr)
+# arr = [12, 5, 8, 3, 10, 1]
