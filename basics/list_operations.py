@@ -771,18 +771,28 @@
 #     arr[i],arr[smallest]=arr[smallest],arr[i]
 # print(arr)
 
-arr = [8, 4, 6]
+# arr = [8, 4, 6]
 
-n = len(arr)
+# n = len(arr)
 
-for i in range(1, n):
-    current = arr[i]
-    j = i - 1
+# for i in range(1, n):
+#     current = arr[i]
+#     j = i - 1
 
-    while j >= 0 and arr[j] > current:
-        arr[j + 1] = arr[j]
-        j -= 1
+#     while j >= 0 and arr[j] > current:
+#         arr[j + 1] = arr[j]
+#         j -= 1
 
-    arr[j + 1] = current
+#     arr[j + 1] = current
 
+# print(arr)
+arr = [15, 7, 12, 3, 9, 1]
+n=len(arr)
+for i in range(1,n):
+    current=arr[i]
+    j=i-1
+    while j>=0 and arr[j]>current:
+        arr[j+1]=arr[j]
+        j-=1
+    arr[j+1]=current
 print(arr)
