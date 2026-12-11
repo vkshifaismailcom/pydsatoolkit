@@ -811,8 +811,14 @@
 # print(f"sorted array: {arr} ")
 # print(f"total shift:{count} ")
 arr = [14, 3, 9, 1, 20, 7]
-new=sorted(arr)
-print(arr)
-arr.sort(reverse=True)
-print(arr)
+# new=sorted(arr)
+# print(arr)
+# arr.sort(reverse=True)
+# print(arr)
+# print(new)
+new=[]
+while arr:
+    small=max(arr)
+    new.append(small)
+    arr.remove(small)
 print(new)
