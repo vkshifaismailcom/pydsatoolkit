@@ -828,31 +828,57 @@
 # print(hash(a))
 # print(hash(b))
 
-def hash_function(key):
-    return key % 5
+# def hash_function(key):
+#     return key % 5
 
 
-# Create an empty hash table
-hash_table = [None] * 5
+# # Create an empty hash table
+# hash_table = [None] * 5
 
 
-# Insert elements
-keys = [10, 12, 15, 18]
+# # Insert elements
+# keys = [10, 12, 15, 18]
 
-for key in keys:
-    index = hash_function(key)
-    hash_table[index] = key
-
-
-# Display hash table
-print("Hash Table:", hash_table)
+# for key in keys:
+#     index = hash_function(key)
+#     hash_table[index] = key
 
 
-# Search for an element
-target = 12
-index = hash_function(target)
+# # Display hash table
+# print("Hash Table:", hash_table)
 
-if hash_table[index] == target:
-    print("Element found at index:", index)
-else:
-    print("Element not found")
+
+# # Search for an element
+# target = 12
+# index = hash_function(target)
+
+# if hash_table[index] == target:
+#     print("Element found at index:", index)
+# else:
+#     print("Element not found")
+# word = "banana"
+
+# frequency = {}
+
+# for char in word:
+#     if char in frequency:
+#         frequency[char] += 1
+#     else:
+#         frequency[char] = 1
+
+# print(frequency)
+# arr = [4, 2, 4, 3, 2, 4, 5, 3, 2]
+# free={}
+# for letter in arr:
+#     if letter in free:
+#         free[letter]+=1
+#     else:
+#         free[letter]=1
+# print(free)
+# arr = [2, 3, 2, 5, 3, 2]
+
+# frequency = {num:arr.count(num) for num in set(arr)}
+# print(frequency)
+arr = [5, 2, 8, 2, 5, 9, 2, 8, 10]
+free={num:arr.count(num) for num in set(arr)}
+print(free)
