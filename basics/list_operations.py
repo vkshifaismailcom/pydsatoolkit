@@ -879,6 +879,28 @@
 
 # frequency = {num:arr.count(num) for num in set(arr)}
 # print(frequency)
-arr = [5, 2, 8, 2, 5, 9, 2, 8, 10]
-free={num:arr.count(num) for num in set(arr)}
-print(free)
+# arr = [5, 2, 8, 2, 5, 9, 2, 8, 10]
+# free={num:arr.count(num) for num in set(arr)}
+# print(free)
+arr = [2, 4, 6, 2, 8, 4,4]
+# seen=set()
+# free={num:arr.count(num) for num in set(arr)}
+# for num in arr:
+#     if num in seen:
+#         if free[num]>1:
+#             print(f"duplicate {num}")
+#     else:
+#         seen.add(num)
+# print(seen)
+seen=set()
+dup=set()
+for num in arr:
+    if num in seen:
+        if num not in dup:
+            print(f"dup : {num}")
+            dup.add(num)
+    else:
+        seen.add(num)
+print(seen)
+    
+
