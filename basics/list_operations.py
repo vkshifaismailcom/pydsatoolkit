@@ -761,12 +761,28 @@
 #     arr[i], arr[min_index] = arr[min_index], arr[i]
 
 # print(arr)
-arr = [12, 5, 8, 3, 10, 1]
-n=len(arr)
-for i in range(n):
-    smallest=i
-    for j in range(i+1,n):
-        if arr[j]<arr[smallest]:
-            smallest=j
-    arr[i],arr[smallest]=arr[smallest],arr[i]
+# arr = [12, 5, 8, 3, 10, 1]
+# n=len(arr)
+# for i in range(n):
+#     smallest=i
+#     for j in range(i+1,n):
+#         if arr[j]<arr[smallest]:
+#             smallest=j
+#     arr[i],arr[smallest]=arr[smallest],arr[i]
+# print(arr)
+
+arr = [5, 3, 8, 2, 1]
+
+n = len(arr)
+
+for i in range(1, n):
+    current = arr[i]
+    j = i - 1
+
+    while j >= 0 and arr[j] > current:
+        arr[j + 1] = arr[j]
+        j -= 1
+
+    arr[j + 1] = current
+
 print(arr)
