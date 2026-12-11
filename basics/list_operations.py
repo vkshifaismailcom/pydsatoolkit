@@ -771,7 +771,7 @@
 #     arr[i],arr[smallest]=arr[smallest],arr[i]
 # print(arr)
 
-arr = [5, 3, 8, 2, 1]
+arr = [8, 4, 6]
 
 n = len(arr)
 
