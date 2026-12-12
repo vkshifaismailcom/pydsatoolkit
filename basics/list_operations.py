@@ -1043,11 +1043,20 @@
 #     if target==i:
 #         print(f"found {target} ")
 #         break
-numbers = [10, 20, 30, 40, 50]
-left=0
-right=len(numbers)-1
-while left<=right:
-    numbers[left],numbers[right]=numbers[right],numbers[left]
-    left+=1
-    right-=1
+# numbers = [10, 20, 30, 40, 50]
+# left=0
+# right=len(numbers)-1
+# while left<=right:
+#     numbers[left],numbers[right]=numbers[right],numbers[left]
+#     left+=1
+#     right-=1
+# print(numbers)
+numbers = [5, 10, 15, 20, 25, 30, 35, 40]
+print(numbers[2:6])
+print(numbers[:4:])
+print(numbers[::2])
+print(numbers[::-1])
+new=numbers.copy()
+new.append(99)
+print(new)
 print(numbers)
