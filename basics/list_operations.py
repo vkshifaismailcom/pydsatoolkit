@@ -942,10 +942,17 @@
 #     if len(word)<=1:
 #         return word
 #     return reverse(word[1:])+word[0]
-sentance="shifa ismail vk"
-word=sentance.split()
-word.reverse()
+# sentance="shifa ismail vk"
+# word=sentance.split()
+# word.reverse()
 # result=[]
 # for wo in word:
 #     result.append(reverse(wo))
-print(" ".join(word))
+# print(" ".join(word))
+numbers = [15, 8, 32, 4, 21]
+
+mins=numbers[0]
+for i in numbers:
+    if mins >i:
+        mins=i
+print(mins)
