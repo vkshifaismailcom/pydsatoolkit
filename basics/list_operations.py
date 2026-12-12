@@ -1070,9 +1070,17 @@
 #     numbers[i]=numbers[i-1]
 # numbers[index]=value
 # print(numbers)
-numbers = [10, 20, 10, 30, 20, 40, 30]
-one=[]
+# numbers = [10, 20, 10, 30, 20, 40, 30]
+# one=[]
+# for i in numbers:
+#     if i not in one:
+#         one.append(i)
+# print(one)
+numbers = [15, 8, 32, 4, 21]
+right=len(numbers)-1
+left=0
 for i in numbers:
-    if i not in one:
-        one.append(i)
-print(one)
+    numbers[left],numbers[right]=numbers[right],numbers[left]
+    left+=1
+    right-=1
+print(numbers)
