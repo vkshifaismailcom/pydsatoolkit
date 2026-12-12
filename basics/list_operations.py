@@ -1051,12 +1051,14 @@
 #     left+=1
 #     right-=1
 # print(numbers)
-numbers = [5, 10, 15, 20, 25, 30, 35, 40]
-print(numbers[2:6])
-print(numbers[:4:])
-print(numbers[::2])
-print(numbers[::-1])
-new=numbers.copy()
-new.append(99)
-print(new)
-print(numbers)
+# numbers = [5, 10, 15, 20, 25, 30, 35, 40]
+# print(numbers[2:6])
+# print(numbers[:4:])
+# print(numbers[::2])
+# print(numbers[::-1])
+# new=numbers.copy()
+# new.append(99)
+# print(new)
+# print(numbers)
+numbers = [10, 20, 30, 40, 50]
+print(numbers[3]) 
