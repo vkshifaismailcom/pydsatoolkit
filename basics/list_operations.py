@@ -1035,10 +1035,15 @@
 # print(numbers)
 
 
+# numbers = [10, 20, 30, 40, 50]
+# index=2
+# for i in range(index,len(numbers)-1):
+#     numbers[i]=numbers[i+1]
+# numbers.pop()
+# print(numbers)
 numbers = [10, 20, 30, 40, 50]
-index=2
-for i in range(index,len(numbers)-1):
-    numbers[i]=numbers[i+1]
-numbers.pop()
-print(numbers)
-
+target=50
+for i in numbers:
+    if target==i:
+        print(f"found {target} ")
+        break
