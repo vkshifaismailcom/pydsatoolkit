@@ -1002,13 +1002,27 @@
 # print(num[0])
 # print(num[2])
 # print(num[4])
-numbers = [-5, -2, -10, -1]
-min=numbers[0]
-max=numbers[0]
-for i in numbers:
-    if i>=max:
-        max=i
-    elif i<min:
-        min=i
-print(f"maximum: {max}")
-print(f"minimum: {min}")
+# numbers = [-5, -2, -10, -1]
+# min=numbers[0]
+# max=numbers[0]
+# for i in numbers:
+#     if i>=max:
+#         max=i
+#     elif i<min:
+#         min=i
+# print(f"maximum: {max}")
+# print(f"minimum: {min}")
+# numbers = [10, 20, 30, 40]
+# index=2
+# value=99
+# numbers.append(None)
+# for i in range(len(numbers)-1,index,-1):
+#     numbers[i]=numbers[i-1]
+# numbers[index]=value
+# print(numbers)
+numbers = [10, 20, 30, 40, 50]
+index=2
+for i in range(index,len(numbers)-1):
+    numbers[i]=numbers[i+1]
+numbers.pop()
+print(numbers)
