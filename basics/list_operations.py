@@ -882,7 +882,7 @@
 # arr = [5, 2, 8, 2, 5, 9, 2, 8, 10]
 # free={num:arr.count(num) for num in set(arr)}
 # print(free)
-arr = [2, 4, 6, 2, 8, 4,4]
+#arr = [2, 4, 6, 2, 8, 4,4]
 # seen=set()
 # free={num:arr.count(num) for num in set(arr)}
 # for num in arr:
@@ -892,15 +892,28 @@ arr = [2, 4, 6, 2, 8, 4,4]
 #     else:
 #         seen.add(num)
 # print(seen)
-seen=set()
-dup=set()
-for num in arr:
-    if num in seen:
-        if num not in dup:
-            print(f"dup : {num}")
-            dup.add(num)
-    else:
-        seen.add(num)
-print(seen)
-    
-
+# seen=set()
+# dup=set()
+# for num in arr:
+#     if num in seen:
+#         if num not in dup:
+#             print(f"dup : {num}")
+#             dup.add(num)
+#     else:
+#         seen.add(num)
+# print(seen)
+# arr = [12, 25, 38, 45, 60]
+# target = 99
+# for i in arr:
+#     if target in arr:
+#         print("element foounded")
+#         break
+#     else:
+#         print("element is not here")
+#         break
+def count(n):
+    print(n)
+    if n==5:
+        return    
+    count(n+1)
+count(1)
