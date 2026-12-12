@@ -1062,11 +1062,17 @@
 # print(numbers)
 # numbers = [10, 20, 30, 40, 50]
 # print(numbers[3]) 
-numbers = [5, 10, 15, 20, 25]
-index = 3
-value = 99
-numbers.append(None)
-for i in range(len(numbers)-1,index,-1):
-    numbers[i]=numbers[i-1]
-numbers[index]=value
-print(numbers)
+# numbers = [5, 10, 15, 20, 25]
+# index = 3
+# value = 99
+# numbers.append(None)
+# for i in range(len(numbers)-1,index,-1):
+#     numbers[i]=numbers[i-1]
+# numbers[index]=value
+# print(numbers)
+numbers = [10, 20, 10, 30, 20, 40, 30]
+one=[]
+for i in numbers:
+    if i not in one:
+        one.append(i)
+print(one)
