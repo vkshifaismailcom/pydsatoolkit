@@ -983,13 +983,22 @@
 #     for num in numbers:
 #         newlist.append(num)
 #     return newlist
-numbers = [3, 5, 3, 8, 5, 9, 3]
-squares=[]
-for i in numbers:
-    squares.append(i**2)
-print(squares)
-square=[i**2 for i in numbers]
-print(square)
-numbers = [3, 5, 3, 8, 5, 9, 3]
-unique=set(numbers)
-print(unique)
+# numbers = [3, 5, 3, 8, 5, 9, 3]
+# squares=[]
+# for i in numbers:
+#     squares.append(i**2)
+# print(squares)
+# square=[i**2 for i in numbers]
+# print(square)
+# numbers = [3, 5, 3, 8, 5, 9, 3]
+# unique=set(numbers)
+# print(unique)
+num=[]
+num.append(1)
+num.append(2)
+num.append(3)
+num.append(4)
+num.append(5)
+print(num[0])
+print(num[2])
+print(num[4])
