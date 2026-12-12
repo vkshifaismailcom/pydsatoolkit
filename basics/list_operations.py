@@ -942,4 +942,9 @@ def reverse(word):
     if len(word)<=1:
         return word
     return reverse(word[1:])+word[0]
-print(reverse("shifa ismail vk"))
+sentance="shifa ismail vk"
+word=sentance.split()
+result=[]
+for wo in word:
+    result.append(reverse(wo))
+print(" ".join(result))
