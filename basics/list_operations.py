@@ -911,9 +911,16 @@
 #     else:
 #         print("element is not here")
 #         break
-def count(n):
-    print(n)
-    if n==5:
-        return    
-    count(n+1)
-count(1)
+# def count(n):
+#     print(n)
+#     if n==5:
+#         return    
+#     count(n+1)
+# count(1)
+
+def adds(n):
+    if n==0:
+        return 0
+    return n+adds(n-1)
+print(adds(10))
+
