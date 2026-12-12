@@ -949,10 +949,23 @@
 # for wo in word:
 #     result.append(reverse(wo))
 # print(" ".join(word))
-numbers = [15, 8, 32, 4, 21]
+# numbers = [15, 8, 32, 4, 21]
 
-mins=numbers[0]
-for i in numbers:
-    if mins >i:
-        mins=i
-print(mins)
+# mins=numbers[0]
+# for i in numbers:
+#     if mins >i:
+#         mins=i
+# print(mins)
+num=[1,2,3,4,5]
+num.remove(5)
+print(num)
+nums=("s","h","i","f","a")
+#we can't change since it is immutable
+numss={"name":"shifa",
+       "age":18,
+       "course":"bsc in ai"}
+numss["age"]=18.5
+print(numss)
+numbers = [2, 4, 2, 6, 8, 4, 10]
+sets=set(numbers)
+print(sets)
