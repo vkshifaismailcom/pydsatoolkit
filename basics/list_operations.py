@@ -969,17 +969,27 @@
 # numbers = [2, 4, 2, 6, 8, 4, 10]
 # sets=set(numbers)
 # print(sets)
-def first(numbers):
-    print(numbers[0])
-def display(numbers):
-    for num in numbers:
-        print(num)
-def pairs(numbers):
-    for i in numbers:
-        for j in numbers:
-            print(i, j)
-def copylist(numbers):
-    newlist = []
-    for num in numbers:
-        newlist.append(num)
-    return newlist
+# def first(numbers):
+#     print(numbers[0])
+# def display(numbers):
+#     for num in numbers:
+#         print(num)
+# def pairs(numbers):
+#     for i in numbers:
+#         for j in numbers:
+#             print(i, j)
+# def copylist(numbers):
+#     newlist = []
+#     for num in numbers:
+#         newlist.append(num)
+#     return newlist
+numbers = [3, 5, 3, 8, 5, 9, 3]
+squares=[]
+for i in numbers:
+    squares.append(i**2)
+print(squares)
+square=[i**2 for i in numbers]
+print(square)
+numbers = [3, 5, 3, 8, 5, 9, 3]
+unique=set(numbers)
+print(unique)
