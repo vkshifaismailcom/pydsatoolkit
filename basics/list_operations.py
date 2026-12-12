@@ -918,9 +918,16 @@
 #     count(n+1)
 # count(1)
 
-def adds(n):
-    if n==0:
-        return 0
-    return n+adds(n-1)
-print(adds(10))
+# def adds(n):
+#     if n==0:
+#         return 0
+#     return n+adds(n-1)
+# print(adds(10))
 
+def factorial(n):
+    if n == 0 or n == 1:
+        return 1
+
+    return n * factorial(n - 1)
+
+print(factorial(5))
