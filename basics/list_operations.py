@@ -938,13 +938,14 @@
 #     return fibonacci(n - 1) + fibonacci(n - 2)
 
 # print(fibonacci(6))
-def reverse(word):
-    if len(word)<=1:
-        return word
-    return reverse(word[1:])+word[0]
+# def reverse(word):
+#     if len(word)<=1:
+#         return word
+#     return reverse(word[1:])+word[0]
 sentance="shifa ismail vk"
 word=sentance.split()
-result=[]
-for wo in word:
-    result.append(reverse(wo))
-print(" ".join(result))
+word.reverse()
+# result=[]
+# for wo in word:
+#     result.append(reverse(wo))
+print(" ".join(word))
