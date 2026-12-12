@@ -956,16 +956,30 @@
 #     if mins >i:
 #         mins=i
 # print(mins)
-num=[1,2,3,4,5]
-num.remove(5)
-print(num)
-nums=("s","h","i","f","a")
-#we can't change since it is immutable
-numss={"name":"shifa",
-       "age":18,
-       "course":"bsc in ai"}
-numss["age"]=18.5
-print(numss)
-numbers = [2, 4, 2, 6, 8, 4, 10]
-sets=set(numbers)
-print(sets)
+# num=[1,2,3,4,5]
+# num.remove(5)
+# print(num)
+# nums=("s","h","i","f","a")
+# #we can't change since it is immutable
+# numss={"name":"shifa",
+#        "age":18,
+#        "course":"bsc in ai"}
+# numss["age"]=18.5
+# print(numss)
+# numbers = [2, 4, 2, 6, 8, 4, 10]
+# sets=set(numbers)
+# print(sets)
+def first(numbers):
+    print(numbers[0])
+def display(numbers):
+    for num in numbers:
+        print(num)
+def pairs(numbers):
+    for i in numbers:
+        for j in numbers:
+            print(i, j)
+def copylist(numbers):
+    newlist = []
+    for num in numbers:
+        newlist.append(num)
+    return newlist
