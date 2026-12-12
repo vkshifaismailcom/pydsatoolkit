@@ -931,10 +931,15 @@
 #     return n * factorial(n - 1)
 
 # print(factorial(5))
-def fibonacci(n):
-    if n <= 1:
-        return n
+# def fibonacci(n):
+#     if n <= 1:
+#         return n
 
-    return fibonacci(n - 1) + fibonacci(n - 2)
+#     return fibonacci(n - 1) + fibonacci(n - 2)
 
-print(fibonacci(6))
+# print(fibonacci(6))
+def reverse(word):
+    if len(word)<=1:
+        return word
+    return reverse(word[1:])+word[0]
+print(reverse("shifa ismail vk"))
