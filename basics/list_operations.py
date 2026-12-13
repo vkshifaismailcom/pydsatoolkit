@@ -1170,32 +1170,62 @@
 # while current is not None:
 #     print(current.data)
 #     current=current.prev
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+#         self.prev=None
+# numbers = [5, 10, 15, 20, 25]
+# head=None
+# current=None
+# for i in numbers:
+#     newnode=Node(i)
+#     if head is None:
+#         head=newnode
+#         current=newnode
+#     else:
+#         current.next=newnode
+#         newnode.prev=current
+#         current=newnode
+# print("forward")
+# current=head
+# while current is not None:
+#     print(current.data)
+#     current=current.next
+# print("backward")
+# current=head
+# while current.next is not None:
+#     current = current.next
+# while current is not None:
+#     print(current.data)
+#     current=current.prev
+# print(result)
 class Node:
     def __init__(self,data):
         self.data=data
         self.next=None
         self.prev=None
-numbers = [5, 10, 15, 20, 25]
-head=None
-current=None
-for i in numbers:
-    newnode=Node(i)
-    if head is None:
-        head=newnode
-        current=newnode
-    else:
-        current.next=newnode
-        newnode.prev=current
-        current=newnode
-print("forward")
+first = Node(10)
+second = Node(20)
+third = Node(30)
+fresult=[]
+bresult=[]
+first.next=second
+second.next=third
+second.prev=first
+third.prev=second
+head=first
 current=head
+print("forward")
 while current is not None:
-    print(current.data)
+    fresult.append(current.data)
     current=current.next
+print(fresult)
 print("backward")
 current=head
 while current.next is not None:
     current = current.next
 while current is not None:
-    print(current.data)
+    bresult.append(current.data)
     current=current.prev
+print(bresult)
