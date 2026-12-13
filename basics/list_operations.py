@@ -1363,47 +1363,75 @@
 #     current=current.next
 # else:
 #     print("not found")
+# class Node:
+#     def __init__(self, data):
+#         self.data = data
+#         self.next = None
+
+
+# # Creating nodes
+# first = Node(10)
+# second = Node(20)
+# third = Node(30)
+# fourth = Node(40)
+
+# # Connecting nodes
+# first.next = second
+# second.next = third
+# third.next = fourth
+
+# head = first
+
+# # Updating a node
+# target = 200
+# newvalue = 25
+# current = head
+
+
+# while current is not None:
+#     if current.data == target:
+#         current.data = newvalue
+        
+#         break
+
+#     current = current.next
+
+# else:
+#     print("Target not found!")
+
+
+# current = head
+
+# while current is not None:
+#     print(current.data)
+#     current = current.next
 class Node:
     def __init__(self, data):
         self.data = data
         self.next = None
-
-
-# Creating nodes
+        self.prev = None
 first = Node(10)
 second = Node(20)
 third = Node(30)
-fourth = Node(40)
-
-# Connecting nodes
 first.next = second
+second.prev = first
 second.next = third
-third.next = fourth
-
+third.prev = second
 head = first
-
-# Updating a node
-target = 200
-newvalue = 25
+new=Node(40)
+new.next=head
+head.prev=new
+head=new
 current = head
-
-
-while current is not None:
-    if current.data == target:
-        current.data = newvalue
-        
-        break
-
-    current = current.next
-
-else:
-    print("Target not found!")
-
-
-current = head
-
+print("Forward:")
 while current is not None:
     print(current.data)
     current = current.next
-
+current = head
+while current.next is not None:
+    current = current.next
+print("Backward:")
+while current is not None:
+    print(current.data)
+    current = current.prev
     
