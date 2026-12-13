@@ -1085,17 +1085,40 @@
 #     left+=1
 #     right-=1
 # print(numbers)
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# first=Node(5)
+# second=Node(15)
+# third=Node(25)
+# first.next=second
+# second.next=third
+# head=first
+# current=head
+# while current is not None:
+#     print(current.data)
+#     current=current.next
 class Node:
     def __init__(self,data):
         self.data=data
         self.next=None
-first=Node(5)
-second=Node(15)
-third=Node(25)
-first.next=second
-second.next=third
-head=first
+numbers = [10, 20, 30, 40]
+result=[]
+head=None
+current=None
+for i in numbers:
+    newnode=Node(i)
+    if head is None:
+        head=newnode
+        current=newnode
+        result.append(i)
+    else:
+        current.next=newnode
+        current=newnode
+        result.append(i)
 current=head
 while current is not None:
     print(current.data)
     current=current.next
+print(result)
