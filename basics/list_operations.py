@@ -1317,23 +1317,51 @@
 # while current is not None:
 #     print(current.data)
 #     current=current.next
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# first = Node(10)
+# second = Node(20)
+# third = Node(30)
+# four=Node(40)
+# first.next=second
+# second.next=third
+# third.next=four
+# head=first
+# current=head
+# while current.next.data != 20:
+#     current=current.next
+# current.next=current.next.next
+# current=head
+# while current is not None:
+#     print(current.data)
+#     current=current.next
 class Node:
-    def __init__(self,data):
-        self.data=data
-        self.next=None
+    def __init__(self, data):
+        self.data = data
+        self.next = None
+
 first = Node(10)
 second = Node(20)
 third = Node(30)
-four=Node(40)
-first.next=second
-second.next=third
-third.next=four
-head=first
-current=head
-while current.next.data != 20:
-    current=current.next
-current.next=current.next.next
-current=head
+fourth = Node(40)
+
+first.next = second
+second.next = third
+third.next = fourth
+
+head = first
+target = 50
+current = head
+
+
 while current is not None:
-    print(current.data)
+    if current.data == target:
+        print("found")
+        break
     current=current.next
+else:
+    print("not found")
+    
+    
