@@ -1076,11 +1076,26 @@
 #     if i not in one:
 #         one.append(i)
 # print(one)
-numbers = [15, 8, 32, 4, 21]
-right=len(numbers)-1
-left=0
-for i in numbers:
-    numbers[left],numbers[right]=numbers[right],numbers[left]
-    left+=1
-    right-=1
-print(numbers)
+# numbers = [15, 8, 32, 4, 21]
+# right=len(numbers)-1
+# left=0
+
+# while left<right:
+#     numbers[left],numbers[right]=numbers[right],numbers[left]
+#     left+=1
+#     right-=1
+# print(numbers)
+class Node:
+    def __init__(self,data):
+        self.data=data
+        self.next=None
+first=Node(5)
+second=Node(15)
+third=Node(25)
+first.next=second
+second.next=third
+head=first
+current=head
+while current is not None:
+    print(current.data)
+    current=current.next
