@@ -1434,6 +1434,38 @@
 # while current is not None:
 #     print(current.data)
 #     current = current.prev
+# class Node:
+#     def __init__(self, data):
+#         self.data = data
+#         self.next = None
+#         self.prev = None
+# first = Node(10)
+# second = Node(20)
+# third = Node(30)
+# first.next = second
+# second.prev = first
+# second.next = third
+# third.prev = second
+# head = first
+# new=Node(40)
+# current = head
+# while current.next is not None:
+#     current=current.next
+# current.next=new
+# new.prev=current
+   
+# current=head
+# print("Forward:")
+# while current is not None:
+#     print(current.data)
+#     current = current.next
+# current = head
+# while current.next is not None:
+#     current = current.next
+# print("Backward:")
+# while current is not None:
+#     print(current.data)
+#     current = current.prev
 class Node:
     def __init__(self, data):
         self.data = data
@@ -1448,12 +1480,13 @@ second.next = third
 third.prev = second
 head = first
 new=Node(40)
-current = head
-while current.next is not None:
+current=head
+while current.data !=20:
     current=current.next
+new.next=current.next
 current.next=new
 new.prev=current
-   
+new.next.prev=new
 current=head
 print("Forward:")
 while current is not None:
@@ -1466,4 +1499,3 @@ print("Backward:")
 while current is not None:
     print(current.data)
     current = current.prev
-    
