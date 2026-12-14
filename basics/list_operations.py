@@ -1996,9 +1996,16 @@
 
 # print(arr)
 # print("Time taken:", end - start)
-import time
-start=time.time()
-arr=[7,5,3,4,8,9]
-arr.sort()
-end=time.time()
-print(end-start)
+# import time
+# start=time.time()
+# arr=[7,5,3,4,8,9]
+# arr.sort()
+# end=time.time()
+# print(end-start)
+# print(hash(10))
+# print(hash(20))
+# print(hash("hello"))
+# print(hash("world"))
+hell={"name":"shifa","age":18,"coursse":"bca",}
+print(hell["name"])
+print(hell["course"])
