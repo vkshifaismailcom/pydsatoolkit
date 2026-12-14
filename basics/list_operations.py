@@ -1814,16 +1814,29 @@
 #         high=mid-1
 #     else:
 #         low=mid+1
+# arr = [5, 15, 25, 35, 45, 55, 65, 75, 85]
+# target = 45
+# low=0
+# high=len(arr)-1
+# while low<=high:
+#     mid=(low+high)//2
+#     if target==arr[mid]:
+#         print(f"{target} founded at the index {mid}")
+#         break
+#     elif arr[mid]<target:
+#         low=mid+1
+#     else:
+#         high=mid-1
 arr = [5, 15, 25, 35, 45, 55, 65, 75, 85]
-target = 45
+target=15
 low=0
 high=len(arr)-1
 while low<=high:
     mid=(low+high)//2
     if target==arr[mid]:
-        print(f"{target} founded at the index {mid}")
+        print(f"{target} founded at index {mid}")
         break
-    elif arr[mid]<target:
-        low=mid+1
-    else:
+    elif arr[mid]>target:
         high=mid-1
+    else:
+        low=mid+1
