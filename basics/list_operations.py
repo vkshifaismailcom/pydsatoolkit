@@ -1801,16 +1801,29 @@
 #         break
 # else:
 #     print("not founded")
-arr = [10, 20, 30, 40, 50, 60, 70, 80]
-target = 70
+# arr = [10, 20, 30, 40, 50, 60, 70, 80]
+# target = 70
+# low=0
+# high=len(arr)-1
+# while low<=high:
+#     mid=(low+high)//2
+#     if target==arr[mid]:
+#         print(f"founded at index {mid}")
+#         break
+#     elif arr[mid] > target:
+#         high=mid-1
+#     else:
+#         low=mid+1
+arr = [5, 15, 25, 35, 45, 55, 65, 75, 85]
+target = 45
 low=0
 high=len(arr)-1
 while low<=high:
     mid=(low+high)//2
     if target==arr[mid]:
-        print(f"founded at index {mid}")
+        print(f"{target} founded at the index {mid}")
         break
-    elif arr[mid] > target:
-        high=mid-1
-    else:
+    elif arr[mid]<target:
         low=mid+1
+    else:
+        high=mid-1
