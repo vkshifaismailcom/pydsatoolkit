@@ -1848,10 +1848,19 @@
 #         if arr[j]>arr[j+1]:
 #             arr[j],arr[j+1]=arr[j+1],arr[j]
 # print(arr)
-arr = [12, 5, 8, 3, 10, 1]
+# arr = [12, 5, 8, 3, 10, 1]
+# n=len(arr)
+# for i in range(n):
+#     for j in range(n-i-1):
+#         if arr[j]>arr[j+1]:
+#             arr[j],arr[j+1]=arr[j+1],arr[j]
+# print(arr)
+arr = [8, 3, 6, 2, 5]
 n=len(arr)
 for i in range(n):
-    for j in range(n-i-1):
-        if arr[j]>arr[j+1]:
-            arr[j],arr[j+1]=arr[j+1],arr[j]
+    smallest=i
+    for j in range(i+1,n):
+        if arr[j]<arr[smallest]:
+            smallest=j
+    arr[i],arr[smallest]=arr[smallest],arr[i]
 print(arr)
