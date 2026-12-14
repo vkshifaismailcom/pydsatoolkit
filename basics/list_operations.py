@@ -2006,6 +2006,8 @@
 # print(hash(20))
 # print(hash("hello"))
 # print(hash("world"))
-hell={"name":"shifa","age":18,"coursse":"bca",}
-print(hell["name"])
-print(hell["course"])
+# hell={"name":"shifa","age":18,"coursse":"bca",}
+# print(hell["name"])
+# print(hell["course"
+numbers = [10, 20, 10, 30, 40, 20, 50]
+print(set(numbers))
