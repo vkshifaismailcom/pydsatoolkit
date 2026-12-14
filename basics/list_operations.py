@@ -1624,6 +1624,10 @@ new4=Node(40)
 new4.next=head
 head=new4
 current=head
+while current.next.next is not None:
+    current=current.next
+current.next=None
+current=head
 while current is not None :
     print(current.data)
     current=current.next
