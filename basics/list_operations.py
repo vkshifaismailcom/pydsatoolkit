@@ -2050,9 +2050,14 @@ arr = [4, 5, 1, 2, 1, 4, 5]
 # newa=set(list2)
 # co=new&newa
 # print(co)
-def count(n):
-    print(n)
-    if n==1:
-        return
-    count(n-1)
-count(10)
+# def count(n):
+#     print(n)
+#     if n==1:
+#         return
+#     count(n-1)
+# count(10)
+def fact(n):
+    if n==1 or n==0:
+        return 1
+    return n*fact(n-1)
+print(fact(5))
