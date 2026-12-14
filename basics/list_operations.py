@@ -2020,6 +2020,21 @@
 #     else:
 #         free[i]=1
 # print(free)
-word = "banana"
-free={i:word.count(i) for i in set(word)}
+# word = "banana"
+# free={i:word.count(i) for i in set(word)}
+# print(free)
+arr = [4, 5, 1, 2, 1, 4, 5]
+free={}
+
+for i in arr:
+    if i in free:
+        free[i]+=1
+    else:
+        free[i]=1
+for i in arr:
+    if free[i]==1:
+        print(i)
+        break
+else:
+    print("No non-repeating element found")
 print(free)
