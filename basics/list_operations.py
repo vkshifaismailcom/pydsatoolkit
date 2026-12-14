@@ -1927,12 +1927,22 @@
 #         if arr[j]>arr[j+1]:
 #             arr[j],arr[j+1]=arr[j+1],arr[j]
 # print(arr)
-arr = [28, 10, 35, 4, 19, 7]
+# arr = [28, 10, 35, 4, 19, 7]
+# n=len(arr)
+# for i in range(n):
+#     smallest=i
+#     for j in range(i+1,n):
+#         if arr[j]<arr[smallest]:
+#             smallest=j
+#     arr[i],arr[smallest]=arr[smallest],arr[i]
+# print(arr)
+arr = [22, 9, 16, 3, 14, 6]
 n=len(arr)
-for i in range(n):
-    smallest=i
-    for j in range(i+1,n):
-        if arr[j]<arr[smallest]:
-            smallest=j
-    arr[i],arr[smallest]=arr[smallest],arr[i]
+for i in range(1,n):
+    key=arr[i]
+    j=i-1
+    while j >=0 and arr[j]>key:
+        arr[j+1]=arr[j]
+        j-=1
+    arr[j+1]=key
 print(arr)
