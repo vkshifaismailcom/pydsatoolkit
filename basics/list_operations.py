@@ -1568,5 +1568,41 @@
 # another.pop()
 # another.pop()
 # print(another)
-num=[100, 200, 300]
-print(num[-1])
+# num=[100, 200, 300]
+# print(num[-1])
+class Node:
+    def __init__(self, data):
+        self.data=data
+        self.next=None
+first = Node(" ")
+# second = Node(200)
+# third = Node(300)
+# fourth=Node(400)
+# first.next = second
+# second.next = third
+# third.next=fourth
+head=first
+new1=Node(10)
+new2=Node(20)
+new3=Node(30)
+new4=Node(40)
+current=head
+while current.next is not None:
+    current=current.next
+current.next=new1
+current=head
+while current.next is not None:
+    current=current.next
+current.next=new2
+current=head
+while current.next is not None:
+    current=current.next
+current.next=new3
+current=head
+while current.next is not None:
+    current=current.next
+current.next=new4
+current=head
+while current is not None :
+    print(current.data)
+    current=current.next
