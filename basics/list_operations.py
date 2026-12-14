@@ -2066,8 +2066,23 @@ arr = [4, 5, 1, 2, 1, 4, 5]
 #         return 1
 #     return n*fact(n-1)
 # print(fact(5))
-def fib(n):
-    if n<=1:
-        return n
-    return fib(n-1)+fib(n-2)
-print(fib(7))
+# def fib(n):
+#     if n<=1:
+#         return n
+#     return fib(n-1)+fib(n-2)
+# print(fib(7))
+# def reverse(word):
+#     if len(word)==0:
+#         return word
+#     return reverse(word[1:])+word[0]
+# print(reverse("hello"))
+def reverse(word):
+    if len(word)==0:
+        return word
+    return reverse(word[1:])+word[0]
+word="shiifa ismail vk"
+words=word.split()
+result=[]
+for i in words:
+    result.append(reverse(i))
+print(" ".join(result))
