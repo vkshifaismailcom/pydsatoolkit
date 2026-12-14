@@ -1946,10 +1946,21 @@
 #         j-=1
 #     arr[j+1]=key
 # print(arr)
-arr = [34, 12, 45, 8, 21, 5]
+# arr = [34, 12, 45, 8, 21, 5]
+# n=len(arr)
+# for i in range(n):
+#     for j in range(n-i-1):
+#         if arr[j]>arr[j+1]:
+#             arr[j],arr[j+1]=arr[j+1],arr[j]
+# print(arr)
+arr = [29, 7, 18, 3, 25, 11]
 n=len(arr)
 for i in range(n):
-    for j in range(n-i-1):
-        if arr[j]>arr[j+1]:
-            arr[j],arr[j+1]=arr[j+1],arr[j]
+    smallest=i
+    for j in range(i+1,n):
+        if arr[j]<arr[smallest]:
+            smallest=j
+    arr[i],arr[smallest]=arr[smallest],arr[i]
 print(arr)
+
+
