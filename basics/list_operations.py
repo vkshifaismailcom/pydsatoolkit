@@ -1962,13 +1962,22 @@
 #             smallest=j
 #     arr[i],arr[smallest]=arr[smallest],arr[i]
 # print(arr)
-arr = [20, 8, 15, 3, 12, 5]
-n=len(arr)
-for i in range(1,n):
-    key=arr[i]
-    j=i-1
-    while j>=0 and arr[j]>=key:
-        arr[j+1]=arr[j]
-        j-=1
-    arr[j+1]=key
+# arr = [20, 8, 15, 3, 12, 5]
+# n=len(arr)
+# for i in range(1,n):
+#     key=arr[i]
+#     j=i-1
+#     while j>=0 and arr[j]>=key:
+#         arr[j+1]=arr[j]
+#         j-=1
+#     arr[j+1]=key
+# print(arr)
+# arr = [5, 2, 8, 1, 3]
+# new=sorted(arr,reverse=True)
+# print(new)
+# arr.sort(reverse=True)
+# print(arr)
+arr = [30, 10, 50, 20, 40]
+new=sorted(arr)
+news=sorted(arr, reverse=True)
 print(arr)
