@@ -1920,10 +1920,19 @@
 #         low=mid+1
 #     else:
 #         high=mid-1
-arr = [45, 12, 30, 5, 18, 2]
+# arr = [45, 12, 30, 5, 18, 2]
+# n=len(arr)
+# for i in range(n):
+#     for j in range(n-i-1):
+#         if arr[j]>arr[j+1]:
+#             arr[j],arr[j+1]=arr[j+1],arr[j]
+# print(arr)
+arr = [28, 10, 35, 4, 19, 7]
 n=len(arr)
 for i in range(n):
-    for j in range(n-i-1):
-        if arr[j]>arr[j+1]:
-            arr[j],arr[j+1]=arr[j+1],arr[j]
+    smallest=i
+    for j in range(i+1,n):
+        if arr[j]<arr[smallest]:
+            smallest=j
+    arr[i],arr[smallest]=arr[smallest],arr[i]
 print(arr)
