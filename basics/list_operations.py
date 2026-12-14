@@ -2093,12 +2093,27 @@ arr = [4, 5, 1, 2, 1, 4, 5]
 # hel[1][0]="sivk"
 # print(og)
 # print(hel)
-arr = [10, 20, 30, 40, 50]
-max=arr[0]
-min=arr[0]
-for i in arr:
-    if max <i:
-        max=i
-    elif min>i:
-        min=i
-print(min,max)
+# arr = [10, 20, 30, 40, 50]
+# max=arr[0]
+# min=arr[0]
+# for i in arr:
+#     if max <i:
+#         max=i
+#     elif min>i:
+#         min=i
+# print(min,max)
+arr = [10, 20, 30, 40, 50, 60]
+# index=2
+# value=25
+# arr.append(None)
+# for i in range(len(arr)-1,index,-1):
+#     arr[i]=arr[i-1]
+# arr[index]=value
+# print(arr)
+index=2
+value=25
+arr.append(None)
+for i in range(len(arr)-1,index,-1):
+    arr[i]=arr[i-1]
+arr[index]=value
+print(arr)
