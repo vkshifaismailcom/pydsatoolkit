@@ -2011,12 +2011,15 @@
 # print(hell["course"
 # numbers = [10, 20, 10, 30, 40, 20, 50]
 # print(set(numbers))
-word = "banana"
-free={}
-for i in word:
-    if i in free:
-        free[i]+=1
+# word = "banana"
+# free={}
+# for i in word:
+#     if i in free:
+#         free[i]+=1
     
-    else:
-        free[i]=1
+#     else:
+#         free[i]=1
+# print(free)
+word = "banana"
+free={i:word.count(i) for i in set(word)}
 print(free)
