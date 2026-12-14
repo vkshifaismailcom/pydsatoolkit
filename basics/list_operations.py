@@ -2009,5 +2009,14 @@
 # hell={"name":"shifa","age":18,"coursse":"bca",}
 # print(hell["name"])
 # print(hell["course"
-numbers = [10, 20, 10, 30, 40, 20, 50]
-print(set(numbers))
+# numbers = [10, 20, 10, 30, 40, 20, 50]
+# print(set(numbers))
+word = "banana"
+free={}
+for i in word:
+    if i in free:
+        free[i]+=1
+    
+    else:
+        free[i]=1
+print(free)
