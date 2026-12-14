@@ -1977,7 +1977,11 @@
 # print(new)
 # arr.sort(reverse=True)
 # print(arr)
-arr = [30, 10, 50, 20, 40]
-new=sorted(arr)
-news=sorted(arr, reverse=True)
+# arr = [30, 10, 50, 20, 40]
+# new=sorted(arr)
+# news=sorted(arr, reverse=True)
+# print(arr)
+arr = [15, 5, 25, 10, 20]
+print(arr)
+arr.sort(reverse=True)
 print(arr)
