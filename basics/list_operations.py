@@ -2117,9 +2117,17 @@ arr = [4, 5, 1, 2, 1, 4, 5]
 #     arr[i]=arr[i-1]
 # arr[index]=value
 # print(arr)
-arr = [10, 20, 25, 30, 40, 50, 60]
-index=4
-for i in range(index,len(arr)-1):
-    arr[i]=arr[i+1]
-arr=arr[:-1]
+# arr = [10, 20, 25, 30, 40, 50, 60]
+# index=4
+# for i in range(index,len(arr)-1):
+#     arr[i]=arr[i+1]
+# arr=arr[:-1]
+# print(arr)
+arr = [10, 20, 30, 40, 50]
+low=0
+high=len(arr)-1
+while low<high:
+    arr[low],arr[high]=arr[high],arr[low]
+    high-=1
+    low+=1
 print(arr)
