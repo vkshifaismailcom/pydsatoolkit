@@ -1558,9 +1558,13 @@
 # while current is not None:
 #     print(current.data)
 #     current = current.prev
-empty=[]
-empty.append(5)
-empty.append(10)
-empty.append(15)
-empty.append(20)
-print(empty)
+# empty=[]
+# empty.append(5)
+# empty.append(10)
+# empty.append(15)
+# empty.append(20)
+# print(empty)
+another=[10,20,30,40]
+another.pop()
+another.pop()
+print(another)
