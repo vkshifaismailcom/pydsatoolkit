@@ -1673,12 +1673,14 @@ head=None
 rear=None
 new=Node(10)
 if head is None:
+    rear=None
+if head is None:
     head=new
     rear=new
 else:
     rear.next=new
     rear=new
-current=head
+
 new1=Node(20)
 if head is None:
     head=new1
@@ -1700,6 +1702,8 @@ if head is None:
 else:
     rear.next=new3
     rear=new3
+head=head.next
+current=head
 while current is not None:
     print(current.data)
     current=current.next
