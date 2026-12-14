@@ -1631,27 +1631,35 @@
 # while current is not None :
 #     print(current.data)
 #     current=current.next
-class Node:
-    def __init__(self, data):
-        self.data=data
-        self.next=None
-head=None
-new1=Node(10)
-new1.next=head
-head=new1
-new2=Node(20)
-new2.next=head
-head=new2
-new3=Node(30)
-new3.next=head
-head=new3
-new4=Node(40)
-new4.next=head
-head=new4
-head=head.next
+# class Node:
+#     def __init__(self, data):
+#         self.data=data
+#         self.next=None
+# head=None
+# new1=Node(10)
+# new1.next=head
+# head=new1
+# new2=Node(20)
+# new2.next=head
+# head=new2
+# new3=Node(30)
+# new3.next=head
+# head=new3
+# new4=Node(40)
+# new4.next=head
+# head=new4
+# head=head.next
 
-current=head
-while current is not None :
-    print(current.data)
-    print(head.data)
-    current=current.next
+# current=head
+# while current is not None :
+#     print(current.data)
+#     print(head.data)
+#     current=current.next
+queue=[]
+queue.append(10)
+queue.append(20)
+queue.append(30)
+queue.append(40)
+queue.pop(0)
+queue.pop(0)
+print(queue)
