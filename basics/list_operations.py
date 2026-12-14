@@ -1750,21 +1750,32 @@
 #     print(current.data)
 #     current=current.next
 # print(f"front element: {head.data}")
-size=5
-queue=[None]*5
+# size=5
+# queue=[None]*5
+# front=0
+# rear=-1
+# for i in [10,20,30,40,50]:
+#     rear=(rear+1)%size
+#     queue[rear]=i
+# print(queue)
+# queue[0]=None
+# queue[1]=None
+# front=2
+# rear=(rear+1)%size
+# queue[rear]=60
+# rear=(rear+1)%size
+# queue[rear]=70
+# print(queue)
+# print(rear)
+# print(front)
+num=[10,20,30,40]
+size=4
 front=0
-rear=-1
-for i in [10,20,30,40,50]:
-    rear=(rear+1)%size
-    queue[rear]=i
-print(queue)
-queue[0]=None
-queue[1]=None
-front=2
+rear=3
+print(num)
+num[0]=None
+print(num)
+front=1
 rear=(rear+1)%size
-queue[rear]=60
-rear=(rear+1)%size
-queue[rear]=70
-print(queue)
-print(rear)
-print(front)
+num[rear]=70
+print(num)
