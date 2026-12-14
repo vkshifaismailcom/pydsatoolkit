@@ -2076,13 +2076,29 @@ arr = [4, 5, 1, 2, 1, 4, 5]
 #         return word
 #     return reverse(word[1:])+word[0]
 # print(reverse("hello"))
-def reverse(word):
-    if len(word)==0:
-        return word
-    return reverse(word[1:])+word[0]
-word="shiifa ismail vk"
-words=word.split()
-result=[]
-for i in words:
-    result.append(reverse(i))
-print(" ".join(result))
+# def reverse(word):
+#     if len(word)==0:
+#         return word
+#     return reverse(word[1:])+word[0]
+# word="shiifa ismail vk"
+# words=word.split()
+# result=[]
+# for i in words:
+#     result.append(reverse(i))
+# print(" ".join(result))
+# import copy
+# og=[[6,8],[9,7]]
+# hel=copy.deepcopy(og)
+# og[0][1]=5
+# hel[1][0]="sivk"
+# print(og)
+# print(hel)
+arr = [10, 20, 30, 40, 50]
+max=arr[0]
+min=arr[0]
+for i in arr:
+    if max <i:
+        max=i
+    elif min>i:
+        min=i
+print(min,max)
