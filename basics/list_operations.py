@@ -1889,13 +1889,21 @@
 #     arr[j + 1] = key
 
 # print(arr)
-arr = [15, 8, 20, 3, 12, 5]
-n=len(arr)
-for i in range(1,n):
-    key=arr[i]
-    j=i-1
-    while j>=0 and arr[j]>key:
-        arr[j+1]=arr[j]
-        j-=1
-    arr[j+1]=key
-print(arr)
+# arr = [15, 8, 20, 3, 12, 5]
+# n=len(arr)
+# for i in range(1,n):
+#     key=arr[i]
+#     j=i-1
+#     while j>=0 and arr[j]>key:
+#         arr[j+1]=arr[j]
+#         j-=1
+#     arr[j+1]=key
+# print(arr)
+arr = [14, 25, 8, 32, 17, 40]
+target = 325
+for i in arr:
+    if i==target:
+        print("founded")
+        break
+else:
+    print("not founded") 
