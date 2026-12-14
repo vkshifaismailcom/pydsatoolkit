@@ -1790,14 +1790,27 @@
 # queue.append(50)
 # print(queue[0])
 # print(queue)
-arr = [10, 25, 30, 45, 50]
-target=30
+# arr = [10, 25, 30, 45, 50]
+# target=30
 
-for i in range(len(arr)):
+# for i in range(len(arr)):
     
-    if arr[i]==target:
-        ind=i
-        print(f"founded {target} at {i}")
+#     if arr[i]==target:
+#         ind=i
+#         print(f"founded {target} at {i}")
+#         break
+# else:
+#     print("not founded")
+arr = [10, 20, 30, 40, 50, 60, 70, 80]
+target = 70
+low=0
+high=len(arr)-1
+while low<=high:
+    mid=(low+high)//2
+    if target==arr[mid]:
+        print(f"founded at index {mid}")
         break
-else:
-    print("not founded")
+    elif arr[mid] > target:
+        high=mid-1
+    else:
+        low=mid+1
