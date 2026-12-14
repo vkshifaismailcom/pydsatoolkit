@@ -2138,25 +2138,102 @@ arr = [4, 5, 1, 2, 1, 4, 5]
 #         seen.append(i)
         
 # print(seen)
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# f=Node(10)
+# s=Node(20)
+# t=Node(25)
+# fo=Node(40)
+# f.next=s
+# s.next=t
+# t.next=fo
+# head=f
+# current=head
+# while current.next.data != 25:
+#     current=current.next
+# current.next=current.next.next
+# current=head
+# while current is not None:
+#     print(current.data)
+#     current=current.next
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# a=Node(10)
+# b=Node(20)
+# c=Node(30)
+# d=Node(40)
+# a.next=b
+# b.next=c
+# c.next=d
+# head=a
+# new=Node(100)
+# current=head
+# while current.next is not None:
+#     current=current.next
+# current.next=new
+# current=head
+# while current is not None:
+#     print(current.data)
+#     current=current.next
+
+
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# num=[1,2,3,4,5,6,7]
+# head=None
+# current=None
+# for i in num:
+#     new=Node(i)
+#     if head is None:
+#         head=new
+#         current=new
+#     else:
+#         current.next=new
+#         current=new
+# current=head
+# while current is not None:
+#     print(current.data)
+#     current=current.next
+# class Node:
+#     def __init__(self,data):
+#         self.data=data
+#         self.next=None
+# list=[]
+# a=Node(10)
+# b=Node(20)
+# c=Node(30)
+# d=Node(40)
+# a.next=b
+# b.next=c
+# c.next=d
+# head=a
+# current=head
+# while current is not None:
+#     list.append(current.data)
+#     current=current.next
+# print(list)
 class Node:
     def __init__(self,data):
         self.data=data
         self.next=None
-f=Node(10)
-s=Node(20)
-t=Node(30)
-fo=Node(40)
-f.next=s
-s.next=t
-t.next=fo
-head=f
-new=Node(25)
-current=head
-while current.data != 20:
-    current=current.next
-new.next=current.next
-current.next=new
+list=[]
+a=Node(10)
+b=Node(20)
+c=Node(30)
+d=Node(40)
+a.next=b
+b.next=c
+c.next=d
+head=a
 current=head
 while current is not None:
-    print(current.data)
+    list.append(current.data)
     current=current.next
+print(list)
+
