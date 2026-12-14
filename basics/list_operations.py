@@ -2024,17 +2024,29 @@
 # free={i:word.count(i) for i in set(word)}
 # print(free)
 arr = [4, 5, 1, 2, 1, 4, 5]
-free={}
+# free={}
 
-for i in arr:
-    if i in free:
-        free[i]+=1
-    else:
-        free[i]=1
-for i in arr:
-    if free[i]==1:
-        print(i)
-        break
-else:
-    print("No non-repeating element found")
-print(free)
+# for i in arr:
+#     if i in free:
+#         free[i]+=1
+#     else:
+#         free[i]=1
+# for i in arr:
+#     if free[i]==1:
+#         print(i)
+#         break
+# else:
+#     print("No non-repeating element found")
+# print(free)
+# seen=set()
+# for i in arr:
+#     if i in seen:
+#         print(i)
+#     seen.add(i)
+# print(seen)
+list1 = [10, 20, 30, 40, 50]
+list2 = [30, 40, 50, 60, 70]
+new=set(list1)
+newa=set(list2)
+co=new&newa
+print(co)
