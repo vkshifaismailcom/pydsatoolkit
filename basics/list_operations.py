@@ -1779,14 +1779,25 @@
 # rear=(rear+1)%size
 # num[rear]=70
 # print(num)
-from collections import deque
-queue=deque()
-queue.append(10)
-queue.append(20)
-queue.append(30)
-queue.append(40)
-queue.popleft()
-queue.popleft()
-queue.append(50)
-print(queue[0])
-print(queue)
+# from collections import deque
+# queue=deque()
+# queue.append(10)
+# queue.append(20)
+# queue.append(30)
+# queue.append(40)
+# queue.popleft()
+# queue.popleft()
+# queue.append(50)
+# print(queue[0])
+# print(queue)
+arr = [10, 25, 30, 45, 50]
+target=30
+
+for i in range(len(arr)):
+    
+    if arr[i]==target:
+        ind=i
+        print(f"founded {target} at {i}")
+        break
+else:
+    print("not founded")
