@@ -1855,7 +1855,17 @@
 #         if arr[j]>arr[j+1]:
 #             arr[j],arr[j+1]=arr[j+1],arr[j]
 # print(arr)
-arr = [8, 3, 6, 2, 5]
+# arr = [8, 3, 6, 2, 5]
+# n=len(arr)
+# for i in range(n):
+#     smallest=i
+#     for j in range(i+1,n):
+#         if arr[j]<arr[smallest]:
+#             smallest=j
+#     arr[i],arr[smallest]=arr[smallest],arr[i]
+# print(arr)
+arr = [25, 12, 18, 5, 30, 9]
+
 n=len(arr)
 for i in range(n):
     smallest=i
