@@ -2123,11 +2123,18 @@ arr = [4, 5, 1, 2, 1, 4, 5]
 #     arr[i]=arr[i+1]
 # arr=arr[:-1]
 # print(arr)
-arr = [10, 20, 30, 40, 50]
-low=0
-high=len(arr)-1
-while low<high:
-    arr[low],arr[high]=arr[high],arr[low]
-    high-=1
-    low+=1
-print(arr)
+# arr = [10, 20, 30, 40, 50]
+# low=0
+# high=len(arr)-1
+# while low<high:
+#     arr[low],arr[high]=arr[high],arr[low]
+#     high-=1
+#     low+=1
+# print(arr)
+arr = [10, 20, 10, 30, 20, 40, 50, 30]
+seen=[]
+for i in arr:
+    if i not in seen:
+        seen.append(i)
+        
+print(seen)
