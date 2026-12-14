@@ -1907,16 +1907,23 @@
 #         break
 # else:
 #     print("not founded") 
-arr = [5, 12, 18, 24, 31, 39, 45, 52, 60]
-target =39
-low=0
-high=len(arr)-1
-while low<=high:
-    mid=(low+high)//2
-    if arr[mid]==target:
-        print("founded at ",mid )
-        break
-    elif arr[mid]<target:
-        low=mid+1
-    else:
-        high=mid-1
+# arr = [5, 12, 18, 24, 31, 39, 45, 52, 60]
+# target =39
+# low=0
+# high=len(arr)-1
+# while low<=high:
+#     mid=(low+high)//2
+#     if arr[mid]==target:
+#         print("founded at ",mid )
+#         break
+#     elif arr[mid]<target:
+#         low=mid+1
+#     else:
+#         high=mid-1
+arr = [45, 12, 30, 5, 18, 2]
+n=len(arr)
+for i in range(n):
+    for j in range(n-i-1):
+        if arr[j]>arr[j+1]:
+            arr[j],arr[j+1]=arr[j+1],arr[j]
+print(arr)
