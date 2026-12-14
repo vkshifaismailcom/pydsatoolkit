@@ -2102,7 +2102,7 @@ arr = [4, 5, 1, 2, 1, 4, 5]
 #     elif min>i:
 #         min=i
 # print(min,max)
-arr = [10, 20, 30, 40, 50, 60]
+# arr = [10, 20, 30, 40, 50, 60]
 # index=2
 # value=25
 # arr.append(None)
@@ -2110,10 +2110,16 @@ arr = [10, 20, 30, 40, 50, 60]
 #     arr[i]=arr[i-1]
 # arr[index]=value
 # print(arr)
-index=2
-value=25
-arr.append(None)
-for i in range(len(arr)-1,index,-1):
-    arr[i]=arr[i-1]
-arr[index]=value
+# index=2
+# value=25
+# arr.append(None)
+# for i in range(len(arr)-1,index,-1):
+#     arr[i]=arr[i-1]
+# arr[index]=value
+# print(arr)
+arr = [10, 20, 25, 30, 40, 50, 60]
+index=4
+for i in range(index,len(arr)-1):
+    arr[i]=arr[i+1]
+arr=arr[:-1]
 print(arr)
