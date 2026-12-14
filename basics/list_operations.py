@@ -1981,7 +1981,24 @@
 # new=sorted(arr)
 # news=sorted(arr, reverse=True)
 # print(arr)
-arr = [15, 5, 25, 10, 20]
-print(arr)
-arr.sort(reverse=True)
-print(arr)
+# arr = [15, 5, 25, 10, 20]
+# print(arr)
+# arr.sort(reverse=True)
+# print(arr)
+# import time
+
+# start = time.time()
+
+# arr = [5, 3, 8, 2, 1]
+# arr.sort()
+
+# end = time.time()
+
+# print(arr)
+# print("Time taken:", end - start)
+import time
+start=time.time()
+arr=[7,5,3,4,8,9]
+arr.sort()
+end=time.time()
+print(end-start)
