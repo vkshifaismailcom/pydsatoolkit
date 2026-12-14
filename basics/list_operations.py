@@ -1663,5 +1663,43 @@
 # queue.pop(0)
 # queue.pop(0)
 # print(queue)
-queue=[100, 200, 300]
-print(queue[0])
+# queue=[100, 200, 300]
+# print(queue[0])
+class Node:
+    def __init__(self,data):
+        self.data=data
+        self.next=None
+head=None
+rear=None
+new=Node(10)
+if head is None:
+    head=new
+    rear=new
+else:
+    rear.next=new
+    rear=new
+current=head
+new1=Node(20)
+if head is None:
+    head=new1
+    rear=new1
+else:
+    rear.next=new1
+    rear=new1
+new2=Node(30)
+if head is None:
+    head=new2
+    rear=new2
+else:
+    rear.next=new2
+    rear=new2
+new3=Node(40)
+if head is None:
+    head=new3
+    rear=new3
+else:
+    rear.next=new3
+    rear=new3
+while current is not None:
+    print(current.data)
+    current=current.next
