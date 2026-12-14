@@ -1564,7 +1564,9 @@
 # empty.append(15)
 # empty.append(20)
 # print(empty)
-another=[10,20,30,40]
-another.pop()
-another.pop()
-print(another)
+# another=[10,20,30,40]
+# another.pop()
+# another.pop()
+# print(another)
+num=[100, 200, 300]
+print(num[-1])
