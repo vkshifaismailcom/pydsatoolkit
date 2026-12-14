@@ -1655,11 +1655,13 @@
 #     print(current.data)
 #     print(head.data)
 #     current=current.next
-queue=[]
-queue.append(10)
-queue.append(20)
-queue.append(30)
-queue.append(40)
-queue.pop(0)
-queue.pop(0)
-print(queue)
+# queue=[]
+# queue.append(10)
+# queue.append(20)
+# queue.append(30)
+# queue.append(40)
+# queue.pop(0)
+# queue.pop(0)
+# print(queue)
+queue=[100, 200, 300]
+print(queue[0])
