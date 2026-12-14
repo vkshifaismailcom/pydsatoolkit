@@ -1768,14 +1768,25 @@
 # print(queue)
 # print(rear)
 # print(front)
-num=[10,20,30,40]
-size=4
-front=0
-rear=3
-print(num)
-num[0]=None
-print(num)
-front=1
-rear=(rear+1)%size
-num[rear]=70
-print(num)
+# num=[10,20,30,40]
+# size=4
+# front=0
+# rear=3
+# print(num)
+# num[0]=None
+# print(num)
+# front=1
+# rear=(rear+1)%size
+# num[rear]=70
+# print(num)
+from collections import deque
+queue=deque()
+queue.append(10)
+queue.append(20)
+queue.append(30)
+queue.append(40)
+queue.popleft()
+queue.popleft()
+queue.append(50)
+print(queue[0])
+print(queue)
