@@ -1864,13 +1864,38 @@
 #             smallest=j
 #     arr[i],arr[smallest]=arr[smallest],arr[i]
 # print(arr)
-arr = [25, 12, 18, 5, 30, 9]
+# arr = [25, 12, 18, 5, 30, 9]
 
+# n=len(arr)
+# for i in range(n):
+#     smallest=i
+#     for j in range(i+1,n):
+#         if arr[j]<arr[smallest]:
+#             smallest=j
+#     arr[i],arr[smallest]=arr[smallest],arr[i]
+# print(arr)
+# arr = [5,10,3]
+
+# n = len(arr)
+
+# for i in range(1, n):
+#     key = arr[i]
+#     j = i - 1
+
+#     while j >= 0 and arr[j] > key:
+#         arr[j + 1] = arr[j]
+#         j -= 1
+
+#     arr[j + 1] = key
+
+# print(arr)
+arr = [15, 8, 20, 3, 12, 5]
 n=len(arr)
-for i in range(n):
-    smallest=i
-    for j in range(i+1,n):
-        if arr[j]<arr[smallest]:
-            smallest=j
-    arr[i],arr[smallest]=arr[smallest],arr[i]
+for i in range(1,n):
+    key=arr[i]
+    j=i-1
+    while j>=0 and arr[j]>key:
+        arr[j+1]=arr[j]
+        j-=1
+    arr[j+1]=key
 print(arr)
