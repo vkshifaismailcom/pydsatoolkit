@@ -2131,10 +2131,32 @@ arr = [4, 5, 1, 2, 1, 4, 5]
 #     high-=1
 #     low+=1
 # print(arr)
-arr = [10, 20, 10, 30, 20, 40, 50, 30]
-seen=[]
-for i in arr:
-    if i not in seen:
-        seen.append(i)
+# arr = [10, 20, 10, 30, 20, 40, 50, 30]
+# seen=[]
+# for i in arr:
+#     if i not in seen:
+#         seen.append(i)
         
-print(seen)
+# print(seen)
+class Node:
+    def __init__(self,data):
+        self.data=data
+        self.next=None
+f=Node(10)
+s=Node(20)
+t=Node(30)
+fo=Node(40)
+f.next=s
+s.next=t
+t.next=fo
+head=f
+new=Node(25)
+current=head
+while current.data != 20:
+    current=current.next
+new.next=current.next
+current.next=new
+current=head
+while current is not None:
+    print(current.data)
+    current=current.next
