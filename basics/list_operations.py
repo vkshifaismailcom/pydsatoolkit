@@ -1653,4 +1653,5 @@ head=head.next
 current=head
 while current is not None :
     print(current.data)
+    print(head.data)
     current=current.next
