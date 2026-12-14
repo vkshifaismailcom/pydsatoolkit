@@ -2044,9 +2044,15 @@ arr = [4, 5, 1, 2, 1, 4, 5]
 #         print(i)
 #     seen.add(i)
 # print(seen)
-list1 = [10, 20, 30, 40, 50]
-list2 = [30, 40, 50, 60, 70]
-new=set(list1)
-newa=set(list2)
-co=new&newa
-print(co)
+# list1 = [10, 20, 30, 40, 50]
+# list2 = [30, 40, 50, 60, 70]
+# new=set(list1)
+# newa=set(list2)
+# co=new&newa
+# print(co)
+def count(n):
+    print(n)
+    if n==1:
+        return
+    count(n-1)
+count(10)
